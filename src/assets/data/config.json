@@ -18,9 +18,9 @@
     ]
   },
   "banner": {
-    "message": "We’re closed for our holiday break from January 1 to January 21, 2026. We’ll reopen on January 22, 2026!",
-    "start": "2025-12-26",
-    "end": "2026-01-21"
+    "message": "We’re closed for our holiday break from January 1 to January 20, 2027. We’ll reopen on January 21, 2027!",
+    "start": "2026-12-31",
+    "end": "2027-01-20"
   },
   "hours": [
     { "days": ["Monday", "Tuesday"], "opens": null, "closes": null },
@@ -31,14 +31,10 @@
     { "days": ["Sunday"], "opens": "09:00", "closes": "15:00" }
   ],
   "holidayHours": {
-    "start": "2024-12-12",
-    "end": "2025-01-23",
+    "start": "2027-01-01",
+    "end": "2027-01-20",
     "entries": [
-      { "label": "Christmas Eve (pickups only)", "opens": null, "closes": null },
-      { "label": "December 25–27", "opens": null, "closes": null },
-      { "label": "December 28", "opens": "09:00", "closes": "16:00" },
-      { "label": "December 29–31", "opens": "09:00", "closes": "15:00" },
-      { "label": "January 1–22", "opens": null, "closes": null }
+      { "label": "January 1–20", "opens": null, "closes": null }
     ]
   },
   "menu": {
